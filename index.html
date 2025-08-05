@@ -1,0 +1,404 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Guía Experimental de Física: Determinación de la Densidad de Líquidos</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- MathJax para ecuaciones -->
+  <script src="https://polyfill.io/v3/polyfill.min.js?features=es6"></script>
+  <script id="MathJax-script" async
+    src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js">
+  </script>
+
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #f5f8ff;
+    }
+
+    .contenedor-guia {
+      max-width: 900px;
+      margin: 3em auto;
+      padding: 2em;
+      background: rgba(255, 255, 255, 0.95);
+      border-radius: 15px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    h1, h2, h3 {
+      color: #003366;
+    }
+
+    p, li {
+      line-height: 1.6;
+      font-size: 1rem;
+      color: #333;
+    }
+
+    ul {
+      padding-left: 1.5em;
+    }
+
+    svg {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: -1;
+      width: 100%;
+      height: 100%;
+    }
+
+    @media (max-width: 600px) {
+      .contenedor-guia {
+        padding: 0.7em;
+        margin: 0.5em;
+        max-width: 100vw;
+        font-size: 0.97em;
+      }
+      h1, h2, h3 {
+        font-size: 1.1em;
+      }
+      table {
+        font-size: 0.95em;
+        min-width: 350px !important;
+        width: 100% !important;
+      }
+      th, td {
+        padding: 0.4em !important;
+        word-break: break-word;
+      }
+      img {
+        max-width: 98vw !important;
+        height: auto;
+      }
+      ul {
+        padding-left: 1em;
+      }
+      body {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+
+<!-- CONTENIDO DE LA GUÍA -->
+<div class="contenedor-guia">
+  <h1>Guía Experimental de Física: Determinación de la Densidad de Líquidos</h1>
+
+  <h2>1. Objetivos Específicos</h2>
+  <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin-bottom:2em; min-width:400px;">
+    <thead style="background:#e6f0fa;">
+      <tr>
+        <th>Objetivos Específicos</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr>
+        <td>Comprender el Principio de Arquímedes y su importancia en la física.</td>
+      </tr>
+      <tr>
+        <td>Aplicar el método tradicional de medición de masa y volumen para calcular la densidad.</td>
+      </tr>
+      <tr>
+        <td>Comparar y contrastar los resultados y la utilidad de ambos métodos para dos líquidos distintos.</td>
+      </tr>
+      <tr>
+        <td>Analizar las posibles fuentes de error experimental y las limitaciones de cada método.</td>
+      </tr>
+      <tr>
+        <td>Desarrollar habilidades en el uso de herramientas de laboratorio como la balanza, la probeta graduada y el dinamómetro.</td>
+      </tr>
+    </tbody>
+  </table>
+
+  <h2>2. Marco Teórico Profundizado</h2>
+
+  <h3>¿Qué es la Densidad? (ρ)</h3>
+  <p>
+    La densidad es la relación entre la masa de un objeto y su volumen:<br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( \rho = \frac{m}{V} \)
+    </span>
+  </p>
+  <ul>
+    <li>Unidades: kg/m³ (SI), g/cm³ o g/ml (laboratorio).</li>
+    <li>1 g/ml = 1000 kg/m³.</li>
+    <li>El aceite flota sobre el agua porque tiene menor densidad.</li>
+  </ul>
+
+  <h3>El Principio de Arquímedes</h3>
+  <p>
+    Cuando un cuerpo se sumerge en un fluido, experimenta una fuerza de empuje hacia arriba igual al peso del volumen desplazado:
+    <br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( E = \rho_{\text{líquido}} \cdot V_{\text{sumergido}} \cdot g \)
+    </span>
+  </p>
+  <p>
+    También se puede calcular el empuje como la diferencia de pesos:
+    <br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( E = P_{\text{aire}} - P_{\text{líquido}} \)
+    </span>
+  </p>
+  <p>
+    Si quieres despejar la densidad del líquido usando el empuje:
+    <br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( \rho_{\text{líquido}} = \frac{E}{V \cdot g} \)
+    </span>
+  </p>
+  <p>
+    El peso de un cuerpo se calcula como:
+    <br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( P = m \cdot g \)
+    </span>
+  </p>
+  <img src="yamato.jpg" alt="Acorazado Yamato flotando" style="max-width: 350px; display: block; margin: 1em auto;">
+  <p><em>“El Yamato flotaba porque desplazaba más de 70,000 toneladas de agua, y ese volumen generaba una fuerza de empuje que equilibraba su peso”</em></p>
+
+  <h3>El Método Tradicional</h3>
+  <p>
+    Consiste en medir la masa del líquido y su volumen, y usar la fórmula:
+    <br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( \rho = \frac{m}{V} \)
+    </span>
+  </p>
+  <p>
+    Si necesitas convertir unidades:
+    <br>
+    <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+      \( 1\,\text{g/ml} = 1000\,\text{kg/m}^3 \)
+    </span>
+  </p>
+
+  <h2>3. Ejemplos con Datos y Cálculos Completos</h2>
+
+  <h3>Tabla de Datos: Ejemplo de Objetos y Fluidos</h3>
+  <div style="overflow-x:auto;">
+    <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin-bottom:1em; min-width:400px;">
+      <thead style="background:#e6f0fa;">
+        <tr>
+          <th><strong>Objeto</strong></th>
+          <th><strong>Volumen Sumergido (cm³)</strong></th>
+          <th><strong>Densidad del Objeto (g/cm³)</strong></th>
+          <th><strong>Densidad del Fluido (g/cm³)</strong></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bloque de madera</td>
+          <td>500</td>
+          <td>0.600</td>
+          <td>1.000 (agua)</td>
+        </tr>
+        <tr>
+          <td>Bola de acero</td>
+          <td>100</td>
+          <td>7.800</td>
+          <td>1.000 (agua)</td>
+        </tr>
+        <tr>
+          <td>Hielo</td>
+          <td>1,000</td>
+          <td>0.917</td>
+          <td>1.000 (agua)</td>
+        </tr>
+        <tr>
+          <td>Aceite vegetal</td>
+          <td>1,000</td>
+          <td>0.920</td>
+          <td>1.000 (agua)</td>
+        </tr>
+        <tr>
+          <td>Submarino sumergido</td>
+          <td>10,000</td>
+          <td>1.030</td>
+          <td>1.025 (agua salada)</td>
+        </tr>
+        <tr>
+          <td>Barco de guerra (Yamato)</td>
+          <td>1,000,000,000</td>
+          <td>0.950</td>
+          <td>1.025 (agua salada)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Explicación:</strong> En la tabla anterior se presentan diferentes objetos y fluidos con sus respectivos volúmenes sumergidos y densidades. Estos datos permiten analizar el comportamiento de cada objeto al ser colocado en el fluido correspondiente. La comparación entre la densidad del objeto y la del fluido es clave para predecir si el objeto flotará, se hundirá o quedará en equilibrio.
+  </p>
+
+  <h3>Tabla de Resultados: Flotación y Fuerza de Empuje</h3>
+  <div style="overflow-x:auto;">
+    <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; margin-bottom:2em; min-width:400px;">
+      <thead style="background:#e6f0fa;">
+        <tr>
+          <th><strong>Objeto</strong></th>
+          <th><strong>Fuerza de Flotación (N)</strong></th>
+          <th><strong>¿Flota o se hunde?</strong></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Bloque de madera</td>
+          <td>4.900</td>
+          <td>Flota</td>
+        </tr>
+        <tr>
+          <td>Bola de acero</td>
+          <td>0.980</td>
+          <td>Se hunde</td>
+        </tr>
+        <tr>
+          <td>Hielo</td>
+          <td>9.800</td>
+          <td>Flota parcialmente</td>
+        </tr>
+        <tr>
+          <td>Aceite vegetal</td>
+          <td>9.800</td>
+          <td>Flota</td>
+        </tr>
+        <tr>
+          <td>Submarino sumergido</td>
+          <td>100.400</td>
+          <td>En equilibrio</td>
+        </tr>
+        <tr>
+          <td>Barco de guerra (Yamato)</td>
+          <td>9,800,000.000</td>
+          <td>Flota</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <p>
+    <strong>Explicación de la tabla de resultados:</strong><br>
+    Esta tabla muestra cómo diferentes objetos se comportan al ser colocados en un líquido, dependiendo de la fuerza de flotación que experimentan. La <b>fuerza de flotación</b> es una fuerza hacia arriba que ejerce el líquido sobre el objeto sumergido. Si la fuerza de flotación es suficiente para contrarrestar el peso del objeto, este flota; si no, se hunde. Por ejemplo, el bloque de madera y el aceite vegetal flotan porque su densidad es menor que la del agua, y la fuerza de flotación es suficiente para mantenerlos en la superficie. La bola de acero, en cambio, se hunde porque su densidad es mucho mayor que la del agua y la fuerza de flotación no puede sostenerla. El hielo flota parcialmente porque su densidad es solo un poco menor que la del agua, por eso parte del hielo queda sumergido y parte fuera del agua. El submarino puede estar en equilibrio si ajusta su densidad para igualar la del agua salada, y el barco de guerra (Yamato) flota porque, aunque es muy pesado, desplaza un volumen enorme de agua, generando una gran fuerza de flotación.
+  </p>
+
+  <h2>4. Actividad Práctica</h2>
+
+  <p><strong>Enunciado:</strong> Utiliza la siguiente tabla para registrar los datos de tu experimento práctico aplicando el Principio de Arquímedes. Completa la tabla con tus propios valores y realiza los cálculos correspondientes para determinar la densidad del líquido.</p>
+
+  <!-- Tabla de práctica -->
+  <div style="max-width:700px; margin-bottom:2em;">
+    <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;">
+      <thead style="background:#e6f0fa;">
+        <tr>
+          <th>Objeto</th>
+          <th>Peso en aire (N)</th>
+          <th>Peso sumergido (N)</th>
+          <th>Volumen del objeto (cm³)</th>
+          <th>Empuje (N)</th>
+          <th>Densidad del líquido (kg/m³)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="text" placeholder="Tu objeto"></td>
+          <td><input type="number" step="0.001" placeholder="Peso aire"></td>
+          <td><input type="number" step="0.001" placeholder="Peso sumergido"></td>
+          <td><input type="number" step="1" placeholder="Volumen"></td>
+          <td><input type="number" step="0.001" placeholder="Empuje"></td>
+          <td><input type="number" step="0.1" placeholder="Densidad"></td>
+        </tr>
+        <tr>
+          <td><input type="text" placeholder="Tu objeto"></td>
+          <td><input type="number" step="0.001" placeholder="Peso aire"></td>
+          <td><input type="number" step="0.001" placeholder="Peso sumergido"></td>
+          <td><input type="number" step="1" placeholder="Volumen"></td>
+          <td><input type="number" step="0.001" placeholder="Empuje"></td>
+          <td><input type="number" step="0.1" placeholder="Densidad"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Tabla de resultados vacía debajo de la tabla de práctica -->
+  <div style="max-width:700px; margin-bottom:2em;">
+    <h3>Tabla de Resultados (completa con tus datos)</h3>
+    <table border="1" cellpadding="6" cellspacing="0" style="border-collapse:collapse; width:100%;">
+      <thead style="background:#e6f0fa;">
+        <tr>
+          <th><strong>Objeto</strong></th>
+          <th><strong>Fuerza de Flotación (N)</strong></th>
+          <th><strong>¿Flota o se hunde?</strong></th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><input type="text" placeholder="Objeto"></td>
+          <td><input type="number" step="0.001" placeholder="Fuerza de flotación"></td>
+          <td><input type="text" placeholder="Resultado"></td>
+        </tr>
+        <tr>
+          <td><input type="text" placeholder="Objeto"></td>
+          <td><input type="number" step="0.001" placeholder="Fuerza de flotación"></td>
+          <td><input type="text" placeholder="Resultado"></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- Instrucciones y Reflexión -->
+  <div style="max-width:700px; margin-bottom:2em;">
+    <h3>Instrucciones:</h3>
+    <ol>
+      <li>Mide el peso del objeto en el aire y anótalo.</li>
+      <li>Mide el peso del objeto completamente sumergido en el líquido y anótalo.</li>
+      <li>Calcula el empuje restando el peso sumergido al peso en el aire.</li>
+      <li>Mide o calcula el volumen del objeto (en cm³).</li>
+      <li>
+        Calcula la densidad del líquido usando la fórmula:<br>
+        <span style="background:#f0f8ff; padding:0.2em 0.5em; border-radius:5px;">
+          \( \rho_{\text{líquido}} = \frac{E}{V \cdot g} \)
+        </span>,
+        donde \( E \) es el empuje (en N), \( V \) el volumen (en m³) y \( g = 9.8\,m/s^2 \).
+      </li>
+    </ol>
+
+    <h3>Reflexiona:</h3>
+    <ul>
+      <li>¿Cómo se relaciona el resultado obtenido con el Principio de Arquímedes?</li>
+      <li>¿Por qué es importante medir correctamente el volumen y el peso para calcular la densidad?</li>
+      <li>¿Qué indica que la densidad calculada sea mayor o menor que la del agua?</li>
+      <li>¿Cómo influiría un error en la medición del volumen en el resultado final de la densidad?</li>
+      <li>¿En qué situaciones reales podrías aplicar el método de Arquímedes para identificar materiales o líquidos desconocidos?</li>
+      <li>¿El objeto flota o no? ¿Cómo lo puedes explicar usando la teoría?</li>
+    </ul>
+
+    <h3>Autoevaluación y Metacognición</h3>
+    <ul>
+      <li>¿Qué aprendiste sobre la relación entre masa, volumen y densidad a partir de los experimentos realizados?</li>
+      <li>¿En qué situaciones recomendarías usar el método de Arquímedes y en cuáles el método tradicional? Explica tu razonamiento.</li>
+      <li>¿Qué errores cometiste o podrías cometer durante la medición y cómo los corregirías en futuras prácticas?</li>
+      <li>¿Cómo podrías aplicar el concepto de densidad en situaciones cotidianas o en otras áreas de la ciencia?</li>
+      <li>¿Qué estrategias te ayudaron a comprender mejor los conceptos y resolver los problemas? ¿Qué harías diferente la próxima vez para mejorar tu aprendizaje?</li>
+    </ul>
+  </div>
+</div>
+
+<script>
+  function toggleSolucion(id, btn) {
+    const sol = document.getElementById(id);
+    if (sol.style.display === 'none') {
+      sol.style.display = 'block';
+      btn.textContent = 'Ocultar solución';
+    } else {
+      sol.style.display = 'none';
+      btn.textContent = 'Mostrar solución';
+    }
+  }
+</script>
+</body>
+</html>
